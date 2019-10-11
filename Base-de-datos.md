@@ -1,1 +1,1 @@
-Diccionario de datos (tpv/doc/db/tablas.pdf).
+[Diccionario de datos](https://cacoo.com/diagrams/ELUweNbx78BIScco/EDB4C).
