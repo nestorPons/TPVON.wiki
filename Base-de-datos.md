@@ -1,1 +1,1 @@
-Todo lo relacionado a la base de datos.
+Diccionario de datos (tpv/doc/db/tablas.pdf).
