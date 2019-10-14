@@ -12,3 +12,4 @@ Hemos aplicado todos los pasos académicos para desarrollar la base de datos.
 * [Diccionario de datos.](https://github.com/nestorPons/tpv/blob/master/doc/db/tablas.pdf)
 * [Diseño.](https://github.com/nestorPons/tpv/blob/master/doc/db/app_tpv.pdf)
 ## Diseño físico
+* [Arhivo sql.](https://github.com/nestorPons/tpv/blob/master/apptpv/db/app_tpv.sql)
