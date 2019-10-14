@@ -8,7 +8,7 @@ Para la utilización de la aplicación no es necesario acceder a la base de dato
 ```
 Este se crea al iniciar la aplicación por primera vez. 
 
-Hemos aplicado todos los pasos académicos para desarrollar la base de datos.
+Hemos aplicado 3 pasos  para desarrollar la base de datos:
 
 ## Diseño Conceptual
 * [Diagrama entidad relación.](https://cacoo.com/diagrams/ELUweNbx78BIScco/EDB4C)
