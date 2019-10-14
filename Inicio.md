@@ -1,4 +1,4 @@
-![Logo](https://github.com/nestorPons/tpv/blob/master/htdocs/tpv/img/logo.pngg)
+![Logo](https://github.com/nestorPons/tpv/blob/master/htdocs/tpv/img/logo.png)
 
 #TPVON
 Tpv en linea dirigido a las micropymes del sector servicios.
