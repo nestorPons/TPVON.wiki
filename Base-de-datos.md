@@ -11,7 +11,7 @@ Este se crea al iniciar la aplicación por primera vez.
 Hemos aplicado 3 pasos  para desarrollar la base de datos:
 
 ## Diseño Conceptual
-* [Diagrama entidad relación.](https://cacoo.com/diagrams/ELUweNbx78BIScco/EDB4C)
+* [Diagrama entidad relación.](https://cacoo.com/diagrams/ELUweNbx78BIScco/EDB4C) 
 ## Diseño Lógico
 * [Relaciones.](https://github.com/nestorPons/tpv/blob/master/doc/db/relaciones.png)
 * [Diccionario de datos.](https://github.com/nestorPons/tpv/blob/master/doc/db/tablas.pdf)
