@@ -1,4 +1,5 @@
 Base de datos para la aplicación tpvOn.
+
 Utilizamos MYSQL 8.0 y PhpMyAdmin 4.9.0.1 parra el manejo de las tablas.
 Se ha creado un servidor local dentro de un contenedor docker, que posibilita la opción de desplegar nuestro backend de forma fácil y rápida independientemente del entorno donde se ejecute la aplicación. 
 Para la utilización de la aplicación no se necesita acceder a la base de datos puesto que todos los procesos son internos y no es necesaria su manipulación. No es así para el desarrollo o modificación. 
