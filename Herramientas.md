@@ -15,7 +15,7 @@
 * LAMP            -> Servidor para lanzar la aplicación en local, para pruebas o para no usar hosting.
 * [MiniCSS](https://minicss.org/)        -> Un minimalista framework CSS, con lo básico.
 * Chrome y Firefox-> Marcos indispensables para ejecutar la aplicación. 
-* [Electron] (https://electronjs.org/)       -> Generamos la aplicación de escritorio. 
+* [Electron](https://electronjs.org/)       -> Generamos la aplicación de escritorio. 
 * [Git](https://git-scm.com/)          -> Se ha usado git para el control de versiones.
 * [GitHub](https://github.com)y GitLab(https://gitlab.com) -> Como plataformas para el repositorio remoto y compartir el proyecto.
 * [VSCode](https://code.visualstudio.com) -> Un editor de código abierto. 
