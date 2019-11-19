@@ -4,5 +4,3 @@
 ### [Requisitos mínimos]()
 ### [Instalación]()
 ### [Uso]()
-
-sñlmdñasldas
